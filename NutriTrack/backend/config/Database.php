@@ -1,4 +1,3 @@
-
 <?php
 
 class Database
@@ -13,7 +12,8 @@ class Database
         $password = $config['database']['password'];
         $charset = $config['database']['charset'];
 
-        $dsn = "mysql:host=$host;dbname=$name;charset=$charset";
+        $port = (int)($config["database"]["port"] ?? 3306);
+        $dsn = "mysql:host=$host;port=$port;dbname=$name;charset=$charset";
 
         try {
             $pdo = new PDO($dsn, $username, $password);

@@ -1,0 +1,16 @@
+<h2>Manage records</h2>
+<p class="text-secondary">Choose a category to add or change your records. Removing a meal also removes its entries.</p>
+<div class="d-flex flex-wrap gap-2 mb-3">
+<select id="recordType" aria-label="Record category" class="form-select w-auto">
+<option value="meals">Meals</option><option value="entries">Meal entries</option>
+<option value="goals">Goals</option><option value="summaries">Daily summaries</option>
+<option value="foods" class="admin-only">Foods</option><option value="users" class="admin-only">Users</option>
+</select>
+<select id="parentMeal" aria-label="Meal" class="form-select w-auto"></select></div>
+<div id="recordError" role="alert" class="text-danger"></div>
+<form id="recordForm" class="card p-3 mb-4">
+<div id="recordFields" class="row g-2 mb-3"></div>
+<div><button id="saveRecord" class="btn btn-success">Add</button>
+<button id="cancelRecord" type="button" class="btn btn-light">Clear</button></div>
+</form>
+<div class="table-responsive"><table id="recordsTable" class="table table-hover"><thead></thead><tbody></tbody></table></div>

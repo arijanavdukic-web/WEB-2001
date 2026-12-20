@@ -13,7 +13,7 @@ class UserDAO extends BaseDAO
             [
                 'name',
                 'email',
-                'password_hash'
+                'password_hash', 'two_factor_secret', 'two_factor_enabled', 'google_sub'
             ]
         );
     }
@@ -29,13 +29,13 @@ class UserDAO extends BaseDAO
 
     public function findAll(): array
     {
-        $sql = "SELECT user_id, name, email, created_at FROM users ORDER BY user_id";
+        $sql = "SELECT user_id, name, email, role, two_factor_enabled, created_at FROM users ORDER BY user_id";
         return $this->db->query($sql)->fetchAll();
     }
 
     public function findById(int $id): array|false
     {
-        $sql = "SELECT user_id, name, email, created_at
+        $sql = "SELECT user_id, name, email, role, two_factor_enabled, created_at
                 FROM users
                 WHERE user_id = :id";
 
