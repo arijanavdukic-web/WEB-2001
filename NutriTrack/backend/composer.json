@@ -1,0 +1,17 @@
+{
+    "name": "nutritrack/backend",
+    "require": {
+        "php": ">=8.2",
+        "ext-pdo_mysql": "*",
+        "ext-curl": "*",
+        "flightphp/core": "^3.19",
+        "firebase/php-jwt": "^7.0",
+        "zircote/swagger-php": "^6.12",
+        "robmorgan/phinx": "^0.16",
+        "spomky-labs/otphp": "^11.3"
+    },
+    "require-dev": {"phpunit/phpunit": "^11.5"},
+    "autoload": {"classmap": ["dao", "services", "middleware", "utils", "config/Database.php"]},
+    "config": {"platform": {"php": "8.2.30"}},
+    "scripts": {"test":"phpunit tests/unit", "test:api":"phpunit tests/api", "migrate":"phinx migrate"}
+}

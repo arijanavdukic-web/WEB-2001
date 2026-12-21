@@ -75,3 +75,20 @@ AI-generated suggestions were treated as assistance and were reviewed before bei
 AI tools were used as development support rather than as a replacement for the student's work. Their purpose was to assist with repetitive implementation tasks, provide explanations, generate test data, and support debugging.
 
 The student remains responsible for the final implementation and is expected to understand and explain the project's architecture and functionality.
+## Week 11 update
+
+OpenAI Codex compared the original NutriTrack implementation with the IBU Week 1–11 examples. It generated and modified application code, including authentication, permissions, the database upgrade, route registration, frontend MVC, API documentation and tests. It also ran local PHP, MariaDB and DOM-based checks. The routing helper adapts the course jQuery SPApp pattern. See WEEK11.md for verification scope and limitations.
+
+## Visual update
+
+The text-free logo was generated with OpenAI image generation. Codex integrated real food photographs from Unsplash, local navigation icons and responsive layouts. Image sources are in PHOTOS.md.
+
+Codex adjusted the local dashboard meal grid and integrated the calorie chart into the nutrition overview using existing images.
+After reviewing the supplied screenshot, Codex restored the 45% overview photo and moved the optional chart below the meal cards.
+
+Codex added a Windows PHP launcher, a missing-dependencies API response and profile reset defaults.
+Codex checked the three diagnostic reports with PHP 8.3 and configured the WEB-2001 workspace PHP paths.
+
+## Local project cleanup
+
+Codex separated the Week 11 application from legacy entry points and duplicate routes, added a local setup check and Windows launcher, and packaged Bootstrap and jQuery locally. Tests included a MariaDB database, PHPUnit and Chromium desktop and mobile viewports. The Windows batch launcher requires verification on Windows.

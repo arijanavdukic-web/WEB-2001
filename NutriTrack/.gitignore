@@ -27,3 +27,36 @@ temp/
 
 # SSL certificates
 /backend/config/certificates/
+/backend/.phpunit.cache/
+
+# Private configuration
+/backend/config/config.php
+/backend/config/private/jwt.php
+/backend/logs/
+/backend/.phpunit.cache/
+vendor/
+
+# Temporary repair files
+REPAIR-LOGIN.cmd
+repair-login.php
+LOGIN-HELP.txt
+USDA-SEARCH.txt
+AUTOMATIC-SEARCH.txt
+README.txt
+
+# Legacy Milestone 3 files
+/backend/routes/daily_summary.php
+/backend/routes/external_food.php
+/backend/routes/food.php
+/backend/routes/meal.php
+/backend/routes/meal_entry.php
+/backend/routes/nutrition_goal.php
+/backend/routes/user.php
+/backend/public/.htaccess
+/backend/public/docs/
+/backend/public/index.php
+/backend/public/openapi.yaml
+/frontend/js/api.js
+/frontend/views/mainpage.html
+/composer.json
+/composer.lock

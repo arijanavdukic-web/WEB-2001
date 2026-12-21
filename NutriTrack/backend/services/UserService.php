@@ -14,7 +14,7 @@ class UserService
     // Remove private password data before returning a user.
     private function sanitizeUser(array $user): array
     {
-        unset($user['password_hash']);
+        unset($user['password_hash'], $user['two_factor_secret'], $user['google_sub']);
         return $user;
     }
 

@@ -1,0 +1,17 @@
+
+# Local setup and troubleshooting files
+.vscode/
+Dashboard-preview.png
+START-HERE.txt
+START-NUTRITRACK.cmd
+REPAIR-README.txt
+NutriTrack/local.cmd
+NutriTrack/setup.php
+NutriTrack/REPAIR-LOGIN.cmd
+NutriTrack/repair-login.php
+NutriTrack/LOGIN-HELP.txt
+NutriTrack/AUTOMATIC-SEARCH.txt
+NutriTrack/USDA-SEARCH.txt
+NutriTrack/README.txt
+NutriTrack/backend/config/LauncherIni.php
+NutriTrack/docs/WEEK11.md

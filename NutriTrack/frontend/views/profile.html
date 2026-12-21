@@ -12,7 +12,7 @@
         <div class="col-12 col-xl-4">
             <div class="card border-0 shadow-sm">
                 <div class="card-body text-center py-4">
-                    <div class="profile-avatar" id="profileAvatar">U</div>
+                    <img class="profile-cover" src="assets/images/market.webp" alt="">
                     <h5 class="fw-bold mt-3 mb-1" id="profileDisplayName">
                         Loading profile...
                     </h5>
@@ -111,4 +111,13 @@
             </div>
         </div>
     </div>
+</section>
+<section class="card p-4 mt-4">
+<h4>Two-factor authentication</h4>
+<p>Choose Set up, add the key to an authenticator app and enter the six-digit code to enable it. A current code is also required to disable it.</p>
+<div id="factorResult" role="status"></div>
+<input id="factorCode" class="form-control my-2" placeholder="Authenticator code" autocomplete="one-time-code" inputmode="numeric">
+<div id="factorButtons"><button class="btn btn-outline-success" data-action="setup">Set up</button>
+<button class="btn btn-success" data-action="enable">Enable</button>
+<button class="btn btn-outline-danger" data-action="disable">Disable</button></div>
 </section>

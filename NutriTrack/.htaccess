@@ -1,0 +1,3 @@
+RewriteEngine On
+RewriteRule ^(database|docs)(/|$) - [F]
+RewriteRule ^(AGENTS\.md|README\.md|server\.php|setup\.php|local\.cmd|\.git.*)$ - [F]

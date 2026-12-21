@@ -13,7 +13,7 @@
             </label>
 
             <div class="d-flex flex-column flex-sm-row gap-2">
-                <input id="foodQuery" class="form-control"
+                <input id="foodQuery" maxlength="150" class="form-control"
                        type="search" placeholder="e.g. apple, oats, yogurt">
 
                 <button id="searchFoodButton" class="btn btn-success"
@@ -23,12 +23,12 @@
             </div>
 
             <p class="small text-secondary mt-2 mb-0">
-                Search results are provided by USDA FoodData Central.
+                Search your catalogue and USDA. If USDA is unavailable, the food name is sent to Open Food Facts.
             </p>
         </div>
     </div>
 
-    <div id="foodSearchMessage" class="mb-3"></div>
+    <div id="foodSearchMessage" role="status" class="mb-3"></div>
 
     <div class="d-flex justify-content-between align-items-center mb-3">
         <h5 class="fw-bold mb-0">Search results</h5>
